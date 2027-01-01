@@ -1,0 +1,16 @@
+{
+  "name": "Pellicule — Cinémathèque personnelle",
+  "short_name": "Pellicule",
+  "description": "Votre collection de films, soigneusement rassemblée au même endroit.",
+  "lang": "fr-FR",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#101211",
+  "theme_color": "#101211",
+  "icons": [],
+  "share_target": {
+    "action": "./",
+    "method": "GET",
+    "params": { "title": "title", "text": "text", "url": "url" }
+  }
+}
